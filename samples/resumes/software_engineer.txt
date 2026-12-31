@@ -1,0 +1,23 @@
+Jordan Lee
+jordan.lee@example.com | +1 555 010 1101 | github.com/example-jordan
+
+SUMMARY
+Backend engineer focused on reliable, well-tested services.
+
+EXPERIENCE
+Senior Software Engineer | Meridian Payments | Mar 2020 - Present
+- Designed and built a REST API in Python that handles 3 million requests a day for internal teams.
+- Reduced slow database queries by 60% by redesigning indexes and rewriting reporting SQL in PostgreSQL.
+- Wrote unit and integration tests for payment services, raising coverage from 45% to 85%.
+- Led the investigation of a production outage and introduced alerting that cut recovery time in half.
+- Deployed services in Docker containers on AWS and mentored three junior engineers.
+
+Software Engineer | Brightline Software | Jun 2017 - Feb 2020
+- Built backend services in Python and Java for an online ordering platform.
+- Added a message queue to process order events, removing timeouts during peak traffic.
+
+EDUCATION
+B.Sc. in Computer Science, Eastfield University, 2017
+
+SKILLS
+Python, Java, SQL, PostgreSQL, Docker, AWS, REST APIs

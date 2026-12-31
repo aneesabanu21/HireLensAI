@@ -1,0 +1,21 @@
+Backend Software Engineer
+
+About the role
+Our payments platform team builds the services that process customer transactions. We are looking for an engineer to design, build and operate backend services.
+
+Responsibilities
+- Design and build REST APIs and backend services used by other teams
+- Write automated tests and review code written by teammates
+- Investigate production incidents and improve service reliability
+- Improve database performance for high-volume workloads
+
+Requirements
+- 4+ years of professional software development experience
+- Strong experience building backend services in Python or a similar language
+- Experience designing and maintaining REST APIs
+- Experience with relational databases and SQL
+- Experience writing automated tests
+
+Nice to have
+- Experience with cloud platforms and containers
+- Experience with message queues

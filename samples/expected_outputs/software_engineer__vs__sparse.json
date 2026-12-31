@@ -1,0 +1,20 @@
+{
+  "total_score": 50.5,
+  "recommendation": "HUMAN REVIEW",
+  "triggered_rules": [
+    "jd_missing_must_haves"
+  ],
+  "components": {
+    "must_have_skills": 50.0,
+    "relevant_experience": 55.0,
+    "domain_fit": 0.0,
+    "evidence_of_impact": 86.4,
+    "nice_to_have_skills": 50.0,
+    "stability_constraints": 75.0
+  },
+  "evidence": {
+    "RS1": "not_found",
+    "RS2": "not_found"
+  },
+  "processing_mode": "rule_based"
+}

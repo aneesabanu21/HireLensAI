@@ -1,0 +1,1 @@
+"""Domain-agnostic text utilities (no industry-specific dictionaries). Phase 3."""

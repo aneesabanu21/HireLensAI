@@ -1,0 +1,1 @@
+"""Core domain logic: extraction, matching, scoring, decisions, interview guidance."""

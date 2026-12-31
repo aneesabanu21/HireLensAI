@@ -1,0 +1,28 @@
+{
+  "total_score": 81.5,
+  "recommendation": "SHORTLIST",
+  "triggered_rules": [
+    "shortlist_threshold_met"
+  ],
+  "components": {
+    "must_have_skills": 90.0,
+    "relevant_experience": 85.9,
+    "domain_fit": 74.1,
+    "evidence_of_impact": 87.5,
+    "nice_to_have_skills": 50.0,
+    "stability_constraints": 75.0
+  },
+  "evidence": {
+    "M1": "demonstrated",
+    "M2": "demonstrated",
+    "M3": "demonstrated",
+    "M4": "demonstrated",
+    "M5": "partially_demonstrated",
+    "N1": "partially_demonstrated",
+    "RS1": "demonstrated",
+    "RS2": "demonstrated",
+    "RS3": "uncertain",
+    "RS4": "partially_demonstrated"
+  },
+  "processing_mode": "rule_based"
+}

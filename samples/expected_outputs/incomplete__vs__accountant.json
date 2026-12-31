@@ -1,0 +1,29 @@
+{
+  "total_score": 14.6,
+  "recommendation": "HUMAN REVIEW",
+  "triggered_rules": [
+    "low_extraction_confidence",
+    "missing_experience_section"
+  ],
+  "components": {
+    "must_have_skills": 20.0,
+    "relevant_experience": 10.3,
+    "domain_fit": 15.0,
+    "evidence_of_impact": 0.0,
+    "nice_to_have_skills": 0.0,
+    "stability_constraints": 75.0
+  },
+  "evidence": {
+    "M1": "not_found",
+    "M2": "partially_demonstrated",
+    "M3": "not_found",
+    "M4": "partially_demonstrated",
+    "M5": "not_found",
+    "N1": "not_found",
+    "RS1": "not_found",
+    "RS2": "not_found",
+    "RS3": "uncertain",
+    "RS4": "not_found"
+  },
+  "processing_mode": "rule_based"
+}

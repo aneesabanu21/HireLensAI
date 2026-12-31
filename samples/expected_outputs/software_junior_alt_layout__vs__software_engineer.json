@@ -1,0 +1,29 @@
+{
+  "total_score": 28.2,
+  "recommendation": "REJECT",
+  "triggered_rules": [
+    "essential_requirements_absent"
+  ],
+  "components": {
+    "must_have_skills": 10.0,
+    "relevant_experience": 52.8,
+    "domain_fit": 22.5,
+    "evidence_of_impact": 32.5,
+    "nice_to_have_skills": 0.0,
+    "stability_constraints": 75.0
+  },
+  "evidence": {
+    "M1": "not_found",
+    "M2": "not_found",
+    "M3": "not_found",
+    "M4": "not_found",
+    "M5": "partially_demonstrated",
+    "N1": "not_found",
+    "N2": "not_found",
+    "RS1": "not_found",
+    "RS2": "uncertain",
+    "RS3": "not_found",
+    "RS4": "not_found"
+  },
+  "processing_mode": "rule_based"
+}

@@ -1,0 +1,14 @@
+CONTACT: sam.patel@example.com
+
+Employment History
+2023 to present - Junior Developer, Fernwood Apps
+ * Built small features for a Python web application and fixed bugs reported by users
+ * Wrote basic unit tests for new code
+
+2022 - Intern, Fernwood Apps
+ * Helped the team update documentation
+
+Education
+BSc Computer Science, Lakeview University (2022)
+
+Technical Skills: Python, JavaScript, SQL, Git

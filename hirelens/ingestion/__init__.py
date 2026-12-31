@@ -1,0 +1,1 @@
+"""Document ingestion (PDF / DOCX / TXT / pasted text). Implemented in Phase 2."""

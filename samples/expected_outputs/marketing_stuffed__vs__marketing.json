@@ -1,0 +1,28 @@
+{
+  "total_score": 32.6,
+  "recommendation": "HOLD",
+  "triggered_rules": [
+    "hold_material_gaps"
+  ],
+  "components": {
+    "must_have_skills": 14.0,
+    "relevant_experience": 56.1,
+    "domain_fit": 39.1,
+    "evidence_of_impact": 30.0,
+    "nice_to_have_skills": 2.5,
+    "stability_constraints": 75.0
+  },
+  "evidence": {
+    "M1": "partially_demonstrated",
+    "M2": "listed_without_evidence",
+    "M3": "listed_without_evidence",
+    "M4": "listed_without_evidence",
+    "M5": "listed_without_evidence",
+    "N1": "listed_without_evidence",
+    "RS1": "listed_without_evidence",
+    "RS2": "not_found",
+    "RS3": "not_found",
+    "RS4": "listed_without_evidence"
+  },
+  "processing_mode": "rule_based"
+}

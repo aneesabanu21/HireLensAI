@@ -1,0 +1,7 @@
+# OPTIONAL: only needed for the local embedding provider (HIRELENS_PROVIDER=local_embedding).
+# The application runs without this file (rule-based fallback is always available).
+# Install later with:  python -m pip install -r requirements-embeddings.txt
+#
+# Note: sentence-transformers pulls in PyTorch, which is a large download.
+
+sentence-transformers>=3.0.0
